@@ -12,10 +12,10 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.css" />
-    <link rel="stylesheet" href="./css/basic.css">
-    <link rel="stylesheet" href="./css/style.css">
-    <link rel="stylesheet" href="./css/theme-responsive.css">
-    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="https://kartikrajput.in/m/css/basic.css">
+    <link rel="stylesheet" href="https://kartikrajput.in/m/css/style.css">
+    <link rel="stylesheet" href="https://kartikrajput.in/m/css/theme-responsive.css">
+    <link rel="stylesheet" href="https://kartikrajput.in/m/css/responsive.css">
     <link rel="icon" type="image/x-icon" href="./images/MetaMarq-favicon.png">
 
     
@@ -132,7 +132,63 @@ html {
                     <div class="col-12">
                         <div class="sidebar-menu">
                            
-                           <?php include('include/header.php'); ?>
+                          <style>
+    .banner-bottom nav ul li a {
+    color: #FB2E01;
+}    
+.banner-bottom {
+    background: #fff;
+}
+.banner-bottom li.toggle-menu {
+    background: #FB2E01;
+}
+hr { background-color: #FB2E01; height: 1px; border: 0; }
+.banner-bottom nav ul li:hover {
+    background:#FB2E01;
+}
+.banner-bottom nav ul li a:hover {
+    color:#fff;
+}
+.banner-bottom li.toggle-menu ul.dropdown li > a {
+    font-size: 16px;
+    padding: 10px 15px;
+}
+.top-row h2:after {
+    content: "";
+    width: 50px;
+    height: 3px;
+    background: #777;
+    display: block;
+    margin-top: 5px;
+}
+h2{
+    color:#B92201 !important;
+}
+p{
+    color:#FB2E01;
+}
+h3{
+    color:#B92201 !important;
+}
+h4{
+    color:#B92201 !important;
+    text-align:justify;
+}
+.toggle
+{
+    display:none;
+}
+    </style>
+ <nav>
+                                <ul>
+                                    <li class="close"><a href="javascript:void(0);"><i class="fa-solid fa-xmark"></i></a></li>
+                                    <li><a href="https://mindbookresearch.in/marketing/">Home</a></li>
+                                    <li><a href="about.php">about us</a></li>
+                                    <li><a href="https://mindbookresearch.in/marketing/#services">services</a></li>
+                                    <li><a href="#">portfolio</a></li>
+                                    <li><a href="#">contact us</a></li>
+                                </ul>
+                            </nav>
                            
                         </div>
                         <div class="toggle" style="display:none;">
@@ -146,10 +202,10 @@ html {
         </header>
         <main>
             <section class="banner-area">
-              <?php include('include/logo.php'); ?>
+              <div class="logo-area" style="background:#fff;padding: 0px 0px;"><img src="https://kartikrajput.in/m/images/MetaMarq-logo.zip - 7.PNG" style="width:150px;"></div>
                 <div class="video-wrapper">
                     <video autoplay muted loop>
-                        <source src="./images/banner-video.mp4" type="video/mp4">
+                        <source src="https://kartikrajput.in/m/images/banner-video.mp4" type="video/mp4">
                     </video>
                 </div>
                 <div class="content">
@@ -168,7 +224,27 @@ html {
  
             </section>
             <section class="banner-bottom">
-               <?php include('include/menu.php'); ?>
+             <nav>
+                    <ul>
+                        <li><a href="https://metamarq.co/">Home</a></li>
+                        <li><a href="branding-services">Branding</a></li>
+                        <li><a href="digital-marketing">Marketing</a></li>
+                        <li class="hide-mobile"><a href="content-marketing">Content</a></li>
+                        <li class="hide-tab"><a href="website-development">Website Development</a></li>
+                        <li class="hide-tab"><a href="market-research-service">Market Research</a></li>
+                        <li class="toggle-menu"><a href="javascript:void(0);"><span></span><span></span><span></span></a>
+                            <ul class="dropdown" style="background:#fff;">
+                                <li class="show-mobile" style="display:none"><a href="content-marketing">Content</a></li>
+                                <li class="show-tab" style="display:none"><a href="website-development">Website Development</a></li>
+                                <li class="show-tab" style="display:none"><a href="market-research-service">Market Research</a></li>
+                                <li><a href="lead-generation">Sales & Performance Marketing</a></li>
+                                <li><a href="startup-consulting">Startup & Business Support</a></li>
+                                <li><a href="about-us">About Us</a></li>
+                               <!-- <li><a href="earn.php">Earn-Per-Click</a></li> -->
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
             </section>
             <!--<hr>-->
             <section class="section-padding service-area">
@@ -193,7 +269,7 @@ html {
                             <div class="list">
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/firstsection/1.png" alt="Whatsapp Marketing">
+                                        <img src="https://kartikrajput.in/m/images/firstsection/1.png" alt="Whatsapp Marketing">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Whatsapp Marketing</b></h4>
@@ -202,7 +278,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/firstsection/2.png" alt="Email Marketing">
+                                        <img src="https://kartikrajput.in/m/images/firstsection/2.png" alt="Email Marketing">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Email Marketing</b></h4>
@@ -211,7 +287,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/firstsection/3.png" alt="Linkedin Marketing">
+                                        <img src="https://kartikrajput.in/m/images/firstsection/3.png" alt="Linkedin Marketing">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Linkedin Marketing</b></h4>
@@ -220,7 +296,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/firstsection/4.png" alt="Facebook Marketing">
+                                        <img src="https://kartikrajput.in/m/images/firstsection/4.png" alt="Facebook Marketing">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Facebook Marketing</b></h4>
@@ -229,7 +305,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/firstsection/5.png" alt="Instagram Marketing">
+                                        <img src="https://kartikrajput.in/m/images/firstsection/5.png" alt="Instagram Marketing">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Instagram Marketing</b></h4>
@@ -238,7 +314,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/firstsection/6.png" alt="Content Marketing">
+                                        <img src="https://kartikrajput.in/m/images/firstsection/6.png" alt="Content Marketing">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Content Marketing</b></h4>
@@ -247,7 +323,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/firstsection/7.png"
+                                        <img src="https://kartikrajput.in/m/images/firstsection/7.png"
                                             alt="Website Designing & Development">
                                     </div>
                                     <div class="content">
@@ -257,7 +333,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/firstsection/8.png" alt="Lead Generation">
+                                        <img src="https://kartikrajput.in/m/images/firstsection/8.png" alt="Lead Generation">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Lead Generation</b></h4>
@@ -266,7 +342,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/firstsection/9.png"
+                                        <img src="https://kartikrajput.in/m/images/firstsection/9.png"
                                             alt="Pay-Per-Click Advertisement">
                                     </div>
                                     <div class="content">
@@ -276,7 +352,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/firstsection/10.png" alt="Market Research">
+                                        <img src="https://kartikrajput.in/m/images/firstsection/10.png" alt="Market Research">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Market Research</b></h4>
@@ -285,7 +361,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/firstsection/11.png"
+                                        <img src="https://kartikrajput.in/m/images/firstsection/11.png"
                                             alt="CSR Activities Planning & Promotion">
                                     </div>
                                     <div class="content">
@@ -295,7 +371,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/firstsection/12.png" alt="Brand Development">
+                                        <img src="https://kartikrajput.in/m/images/firstsection/12.png" alt="Brand Development">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Brand Development</b></h4>
@@ -304,7 +380,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/firstsection/13.png"
+                                        <img src="https://kartikrajput.in/m/images/firstsection/13.png"
                                             alt="Startup & Business Support">
                                     </div>
                                     <div class="content">
@@ -314,7 +390,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/firstsection/14.png" alt="Earn-Per-Click">
+                                        <img src="https://kartikrajput.in/m/images/firstsection/14.png" alt="Earn-Per-Click">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Earn-Per-Click</b></h4>
@@ -331,7 +407,7 @@ html {
                     <div class="row">
                         <div class="col-md-7">
                         <div class="content">
-                             <h5 class="text-primary f-4"><img src="./images/portfolio-outline.svg" alt="marketing"> WANT TO SEE MORE FEATURED WORK?</h5> 
+                             <h5 class="text-primary f-4"><img src="https://kartikrajput.in/m/images/portfolio-outline.svg" alt="marketing"> WANT TO SEE MORE FEATURED WORK?</h5> 
                         </div>
                         </div>
                         <div class="col-md-5">
@@ -358,7 +434,7 @@ html {
                             <div class="list">
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/secondsection/branding.jpg" style="height:233px;" alt="Branding" class="img-responsive" />
+                                        <img src="https://kartikrajput.in/m/images/secondsection/branding.jpg" style="height:233px;" alt="Branding" class="img-responsive" />
                                     </div>
                                     <div class="content">
                                         <h3><b style="font-size: 27px;">Branding</b></h3>
@@ -368,7 +444,7 @@ html {
                                 
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/secondsection/designing.jpg" style="height:233px;" alt="Design" class="img-responsive">
+                                        <img src="https://kartikrajput.in/m/images/secondsection/designing.jpg" style="height:233px;" alt="Design" class="img-responsive">
                                     </div>
                                     <div class="content">
                                         <h3><b style="font-size: 27px;">Design</b></h3>
@@ -378,7 +454,7 @@ html {
                                 
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/secondsection/SocialMedia.jpg" style="height:233px;" alt="Social Media Marketing" class="img-responsive" />
+                                        <img src="https://kartikrajput.in/m/images/secondsection/SocialMedia.jpg" style="height:233px;" alt="Social Media Marketing" class="img-responsive" />
                                     </div>
                                     <div class="content">
                                         <h3><b style="font-size: 27px;">Social Media Marketing</b></h3>
@@ -387,7 +463,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/secondsection/contentcreation.jpg" style="height:233px;" alt="Content Creation" class="img-responsive" />
+                                        <img src="https://kartikrajput.in/m/images/secondsection/contentcreation.jpg" style="height:233px;" alt="Content Creation" class="img-responsive" />
                                     </div>
                                     <div class="content">
                                         <h3><b style="font-size: 27px;">Content Creation</b></h3>
@@ -396,7 +472,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/secondsection/webdev.jpg" style="height:233px;" alt="Website Development" class="img-responsive" />
+                                        <img src="https://kartikrajput.in/m/images/secondsection/webdev.jpg" style="height:233px;" alt="Website Development" class="img-responsive" />
                                     </div>
                                     <div class="content">
                                         <h3><b style="font-size: 27px;">Website Development</b></h3>
@@ -405,7 +481,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/secondsection/market-research.jpg" style="height:233px;" alt="Market Research & Analytics" class="img-responsive" />
+                                        <img src="https://kartikrajput.in/m/images/secondsection/market-research.jpg" style="height:233px;" alt="Market Research & Analytics" class="img-responsive" />
                                     </div>
                                     <div class="content">
                                         <h3><b style="font-size: 27px;">Market Research & Analytics</b></h3>
@@ -415,7 +491,7 @@ html {
                                 
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/secondsection/strategy.jpg" style="height:233px;" alt="Strategy" class="img-responsive">
+                                        <img src="https://kartikrajput.in/m/images/secondsection/strategy.jpg" style="height:233px;" alt="Strategy" class="img-responsive">
                                     </div>
                                     <div class="content">
                                     <h3><b style="font-size: 27px;">Strategy</b></h3>
@@ -425,7 +501,7 @@ html {
                                 
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/secondsection/performancemarketing.png" style="height:233px;" alt="Performance Marketing & CRO" class="img-responsive" />
+                                        <img src="https://kartikrajput.in/m/images/secondsection/performancemarketing.png" style="height:233px;" alt="Performance Marketing & CRO" class="img-responsive" />
                                     </div>
                                     <div class="content">
                                         <h3><b style="font-size: 27px;">Performance Marketing & CRO</b></h3>
@@ -435,7 +511,7 @@ html {
                                 
                                    <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/secondsection/startup.jpg" style="height:233px;" alt="Startup& Business Support" class="img-responsive" />
+                                        <img src="https://kartikrajput.in/m/images/secondsection/startup.jpg" style="height:233px;" alt="Startup& Business Support" class="img-responsive" />
                                     </div>
                                     <div class="content">
                                         <h3><b style="font-size: 27px;">Startup & Business Support</b></h3>
@@ -464,7 +540,7 @@ html {
                             <div class="list">
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/unique1.jpeg"  style="height:300px;" alt="Customized Solutions">
+                                        <img src="https://kartikrajput.in/m/images/unique1.jpeg"  style="height:300px;" alt="Customized Solutions">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff">Customized Solutions</b></h4>
@@ -475,7 +551,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/unique2.jpeg" style="height:300px;" alt="Expertise and Innovation">
+                                        <img src="https://kartikrajput.in/m/images/unique2.jpeg" style="height:300px;" alt="Expertise and Innovation">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff">Expertise and Innovation</b></h4>
@@ -486,7 +562,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/unique3.jpeg"  style="height:300px;" alt="Transparency and Collaboration">
+                                        <img src="https://kartikrajput.in/m/images/unique3.jpeg"  style="height:300px;" alt="Transparency and Collaboration">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff">Transparency and Collaboration</b></h4>
@@ -496,7 +572,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/thirdsection/Results-DrivenApproach.jpg" style="height:300px;" alt="Results-Driven Approach">
+                                        <img src="https://kartikrajput.in/m/images/thirdsection/Results-DrivenApproach.jpg" style="height:300px;" alt="Results-Driven Approach">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff">Results-Driven Approach</b></h4>
@@ -506,7 +582,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/thirdsection/ContinuousSupportandOptimization.jpg" style="height:300px;" alt="Continuous Support and Optimization">
+                                        <img src="https://kartikrajput.in/m/images/thirdsection/ContinuousSupportandOptimization.jpg" style="height:300px;" alt="Continuous Support and Optimization">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff">Continuous Support and Optimization</b></h4>
@@ -517,7 +593,7 @@ html {
                                 </div>
                                 <div class="item">
                                     <div class="image-wrapper">
-                                        <img src="./images/thirdsection/Passion-for-Success.jpg" style="height:300px;" alt="Passion for Success">
+                                        <img src="https://kartikrajput.in/m/images/thirdsection/Passion-for-Success.jpg" style="height:300px;" alt="Passion for Success">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff">Passion for Success</b></h4>
@@ -553,7 +629,7 @@ html {
                             <div class="list">
                                 <div class="item" id="food-and-Beverages">
                                     <div class="image-wrapper">
-                                        <img src="./images/food.jpeg" style="height:312px;" alt="Food & Beverages">
+                                        <img src="https://kartikrajput.in/m/images/food.jpeg" style="height:312px;" alt="Food & Beverages">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Food & Beverages</b></h4>
@@ -562,7 +638,7 @@ html {
                                 </div>
                                 <div class="item" id="non-profit">
                                     <div class="image-wrapper">
-                                        <img src="./images/fourthsection/non-profit.webp" style="height:312px;" alt="Non-Profit">
+                                        <img src="https://kartikrajput.in/m/images/fourthsection/non-profit.webp" style="height:312px;" alt="Non-Profit">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Non-Profit</b></h4>
@@ -571,7 +647,7 @@ html {
                                 </div>
                                 <div class="item" id="it-company">
                                     <div class="image-wrapper">
-                                        <img src="./images/education.jpeg" style="height:312px;" alt="IT Company">
+                                        <img src="https://kartikrajput.in/m/images/education.jpeg" style="height:312px;" alt="IT Company">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">IT Company</b></h4>
@@ -580,7 +656,7 @@ html {
                                 </div>
                                 <div class="item" id="real-estate">
                                     <div class="image-wrapper">
-                                        <img src="./images/real-estate.jpeg" style="height:312px;" alt="Real Estate">
+                                        <img src="https://kartikrajput.in/m/images/real-estate.jpeg" style="height:312px;" alt="Real Estate">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Real Estate</b></h4>
@@ -589,7 +665,7 @@ html {
                                 </div>
                                 <div class="item" id="political-marketing">
                                     <div class="image-wrapper">
-                                        <img src="./images/fourthsection/Political-Campaign.webp" style="height:312px;" alt="Political Marketing">
+                                        <img src="https://kartikrajput.in/m/images/fourthsection/Political-Campaign.webp" style="height:312px;" alt="Political Marketing">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Political Marketing</b></h4>
@@ -598,7 +674,7 @@ html {
                                 </div>
                                 <div class="item" id="cosmetic-beauty-and-salon">
                                     <div class="image-wrapper">
-                                        <img src="./images/Beauty-and-Fashion.jpeg" style="height:312px;" alt="Cosmetic, Beauty & Salon">
+                                        <img src="https://kartikrajput.in/m/images/Beauty-and-Fashion.jpeg" style="height:312px;" alt="Cosmetic, Beauty & Salon">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Cosmetic, Beauty & Salon</b></h4>
@@ -607,7 +683,7 @@ html {
                                 </div>
                                 <div class="item" id="jewelry">
                                     <div class="image-wrapper">
-                                        <img src="./images/fourthsection/Jewelry.jpg" style="height:312px;" alt="Jewelry">
+                                        <img src="https://kartikrajput.in/m/images/fourthsection/Jewelry.jpg" style="height:312px;" alt="Jewelry">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Jewelry</b></h4>
@@ -616,7 +692,7 @@ html {
                                 </div>
                                 <div class="item" id="astrology">
                                     <div class="image-wrapper">
-                                        <img src="./images/fourthsection/Astrology.jpeg" style="height:312px;" alt="Astrology">
+                                        <img src="https://kartikrajput.in/m/images/fourthsection/Astrology.jpeg" style="height:312px;" alt="Astrology">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Astrology</b></h4>
@@ -626,7 +702,7 @@ html {
                                 
                                  <div class="item" id="event-management">
                                     <div class="image-wrapper">
-                                        <img src="./images/fourthsection/event.webp" style="height:312px;" alt="Event Management">
+                                        <img src="https://kartikrajput.in/m/images/fourthsection/event.webp" style="height:312px;" alt="Event Management">
                                     </div>
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Event Management</b></h4>
@@ -637,7 +713,7 @@ html {
                                 
                                  <div class="item" id="gaming">
                                     <div class="image-wrapper">
-                                        <img src="./images/fourthsection/Gaming.jpg" style="height:312px;" alt="Gaming"> 
+                                        <img src="https://kartikrajput.in/m/images/fourthsection/Gaming.jpg" style="height:312px;" alt="Gaming"> 
                                     </div> 
                                     <div class="content">
                                         <h4><b style="color:#fff;font-size:29px;">Gaming</b></h4>
@@ -654,7 +730,7 @@ html {
                     <div class="row" style="row-gap: 30px;">
                         <div class="col-lg-6">
                             <div class="image-wrapper" style="border: 10px solid #fff;padding: 0px;">
-                                <img src="./images/footer-logo.PNG" alt="who we are" class="img-responsive">
+                                <img src="https://kartikrajput.in/m/images/footer-logo.PNG" alt="who we are" class="img-responsive">
                             </div>
                         </div>
                         <div class="col-lg-6">
@@ -681,7 +757,7 @@ html {
                         </div>
                         <div class="col-lg-6" style="padding-right: 0px;">
                             <div class="image-wrapper lh-0">
-                                <img src="./images/what-we-do-img.jpg" alt="what we do" class="img-responsive">
+                                <img src="https://kartikrajput.in/m/images/what-we-do-img.jpg" alt="what we do" class="img-responsive">
                             </div>
                         </div>
                     </div>
@@ -701,7 +777,7 @@ html {
                         <div class="col-lg-4">
                             <div class="item" style="border: 1px solid #fff;background: #fff;">
                                 <div class="icon" style="background:#EB2B01;">
-                                    <img src="./images/Customized-Solutions.png" alt="Results First, Pay Later" />
+                                    <img src="https://kartikrajput.in/m/images/Customized-Solutions.png" alt="Results First, Pay Later" />
                                 </div>
                                 <div class="content color-white">
                                     <h4 class="f-4"><b style="color:#EB2B01;font-size: 20px;">Results First, Pay Later</b></h4>
@@ -713,7 +789,7 @@ html {
                             <div class="item" style="border: 1px solid #fff;background: #fff;">
                                 <div class="icon" style="background:#EB2B01;">
 
-                                    <img src="./images/Expertise-and-Experience.png" alt="Less Paid Ads, More Organic Growth" />
+                                    <img src="https://kartikrajput.in/m/images/Expertise-and-Experience.png" alt="Less Paid Ads, More Organic Growth" />
                                 </div>
                                 <div class="content color-white">
                                     <h4 class="f-4"><b style="color:#EB2B01;font-size: 20px;">Less Paid Ads, More Organic Growth</b></h4>
@@ -725,7 +801,7 @@ html {
                         <div class="col-lg-4">
                             <div class="item" style="border: 1px solid #fff;background: #fff;">
                                 <div class="icon" style="background:#EB2B01;">
-                                    <img src="./images/Transparent-Communication.png" alt="Transparent Communication">
+                                    <img src="https://kartikrajput.in/m/images/Transparent-Communication.png" alt="Transparent Communication">
                                 </div>
                                 <div class="content color-white">
                                     <h4 class="f-4"><b style="color:#EB2B01;font-size: 20px;">Transparent Communication</b></h4>
@@ -740,7 +816,7 @@ html {
                         <div class="col-lg-4">
                             <div class="item" style="border: 1px solid #fff;background: #fff;">
                                 <div class="icon" style="background:#EB2B01;">
-                                    <img src="./images/Transparent-Communication.png" alt="Custom Strategies for Every Business" />
+                                    <img src="https://kartikrajput.in/m/images/Transparent-Communication.png" alt="Custom Strategies for Every Business" />
                                 </div>
                                 <div class="content color-white">
                                     <h4 class="f-4"><b style="color:#EB2B01;font-size: 20px;">Custom Strategies for Every Business</b></h4>
@@ -751,7 +827,7 @@ html {
                         <div class="col-lg-4">
                             <div class="item" style="border: 1px solid #fff;background: #fff;">
                                 <div class="icon" style="background:#EB2B01;">
-                                    <img src="./images/Collaborative-Partnership.png" alt="Data-Driven & Performance Oriented" />
+                                    <img src="https://kartikrajput.in/m/images/Collaborative-Partnership.png" alt="Data-Driven & Performance Oriented" />
                                 </div>
                                 <div class="content color-white">
                                     <h4 class="f-4"><b style="color:#EB2B01;font-size: 20px;">Data-Driven & Performance Oriented</b></h4>
@@ -762,7 +838,7 @@ html {
                         <div class="col-lg-4">
                             <div class="item" style="border: 1px solid #fff;background: #fff;">
                                 <div class="icon" style="background:#EB2B01;">
-                                    <img src="./images/Continuous-Support-and-Optimization.png"
+                                    <img src="https://kartikrajput.in/m/images/Continuous-Support-and-Optimization.png"
                                         alt="Expert-Led, Innovation-Driven" />
                                 </div>
                                 <div class="content color-white">
@@ -775,7 +851,7 @@ html {
                         <div class="col-lg-4">
                             <div class="item" style="border: 1px solid #fff;background: #fff;">
                                 <div class="icon" style="background:#EB2B01;">
-                                    <img src="./images/Collaborative-Partnership.png" alt="Collaborative Partnership">
+                                    <img src="https://kartikrajput.in/m/images/Collaborative-Partnership.png" alt="Collaborative Partnership">
                                 </div>
                                 <div class="content color-white">
                                     <h4 class="f-4"><b style="color:#EB2B01;font-size: 20px;">Collaborative Partnership</b></h4>
@@ -791,7 +867,7 @@ html {
                          <div class="col-lg-4">
                             <div class="item" style="border: 1px solid #fff;background: #fff;">
                                 <div class="icon" style="background:#EB2B01;">
-                                    <img src="./images/Continuous-Support-and-Optimization.png"
+                                    <img src="https://kartikrajput.in/m/images/Continuous-Support-and-Optimization.png"
                                         alt="Full-Service Growth Partner" />
                                 </div>
                                 <div class="content color-white">
@@ -968,22 +1044,22 @@ html {
                             <div class="list" style="background:#fff;outline: 1px dashed #fff;">
                                 <div class="item">
                                     <div class="inner">
-                                        <img src="./images/partner1.png" alt="partner">
+                                        <img src="https://kartikrajput.in/m/images/partner1.png" alt="partner">
                                     </div>
                                 </div>
                                 <div class="item">
                                     <div class="inner">
-                                        <img src="./images/partner2.png" alt="partner">
+                                        <img src="https://kartikrajput.in/m/images/partner2.png" alt="partner">
                                     </div>
                                 </div>
                                 <div class="item">
                                     <div class="inner">
-                                        <img src="./images/partner3.png" alt="partner">
+                                        <img src="https://kartikrajput.in/m/images/partner3.png" alt="partner">
                                     </div>
                                 </div>
                                 <div class="item">
                                     <div class="inner">
-                                        <img src="./images/partner4.png" alt="partner">
+                                        <img src="https://kartikrajput.in/m/images/partner4.png" alt="partner">
                                     </div>
                                 </div>
                             </div>
@@ -1066,11 +1142,196 @@ html {
                 </div>
             </section>
         </main>
-      <?php include('include/footer.php'); ?>
+      
+<style>
+    .content ul li a:hover{
+    color:#B92201 !important;
+   
+}
+</style>
+  <footer class="bg-secondary" style="background:#FB2E01;" id="footer">
+            <div class="footer-top">
+                <div class="container">
+                    <div class="row row1">
+                        <div class="col-12">
+                            <div class="logo-area">
+                                <h4 class="ls-1 text-primary color-white"><img src="images/footer-logo.PNG" style="width:200px;"></h4>
+                            </div>
+                        </div>
+                    </div>
+                   
+                    <div class="row row3" style="row-gap: 30px;">
+                        <div class="col-md-6 col-lg-3">
+                            <div class="content">
+                                <h6 class="color-white text-upper text-primary">Main</h6>
+                                <ul>
+                                    <li><a href="https://metamarq.co/">Home</a></li>
+                                    <li><a href="branding-services">Branding</a></li>
+                                    <li><a href="digital-marketing">Marketing</a></li>
+                                    <li><a href="content-marketing">Content</a></li>
+                                    <li><a href="website-development">Website Development</a></li>
+                                    <li><a href="market-research-service">Market Research</a></li>
+                                    <li><a href="lead-generation">Sales & Performance Marketing  </a></li>
+                                    <li><a href="startup-consulting">Startup & Business Support</a></li>
+                                    
+                                     
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="content">
+                                <h6 class="color-white text-upper text-primary">Company</h6>
+                                <ul>
+                                    <li><a href="about-us">About Us</a></li>
+                                    <li><a href="https://metamarq.co/#metamarq-digital-agency">MetaMarq Digital Services</a></li>
+                                    <li><a href="https://metamarq.co/#what-makes-us-different-home">What Makes Us Different?</a></li>
+                                    <li><a href="https://metamarq.co/#who-we-are">Who We Are?</a></li>
+                                    <li><a href="https://metamarq.co/#what-we-do">What We Do?</a></li>
+                                    <li><a href="https://metamarq.co/#why-choose-us">Why Choose Us?</a></li>
+                                    <li><a href="https://metamarq.co/#metamarq-client-feedback-reviews">Client Feedback & Reviews</a></li>
+                                 
+                                    
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="content">
+                                <h6 class="color-white text-upper text-primary">Industries</h6>
+                                <ul>
+                                    <li><a href="https://metamarq.co/#food-and-Beverages">Food & Beverages </a></li>
+                                    <li><a href="https://metamarq.co/#non-profit">Non-Profit</a></li>
+                                    <li><a href="https://metamarq.co/#it-company">IT Company</a></li>
+                                    <li><a href="https://metamarq.co/#real-estate">Real Estate</a></li>
+                                    <li><a href="https://metamarq.co/#political-marketing">Political Marketing</a></li>
+                                    <li><a href="https://metamarq.co/#cosmetic-beauty-and-salon">Cosmetic, Beauty & Salon</a></li>
+                                    <li><a href="https://metamarq.co/#jewelry">Jewelry</a></li>
+                                    <li><a href="https://metamarq.co/#astrology">Astrology</a></li>
+                                    <li><a href="https://metamarq.co/#event-management">Event Management</a></li>
+                                    <li><a href="https://metamarq.co/#gaming">Gaming</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="content">
+                                <h6 class="color-white text-upper text-primary">Other</h6>
+                                <ul>
+                                    <li><a href="contact-us">Contact Us</a></li>
+                                    <li><a href="sitemap">Sitemap</a></li>
+                                    <li><a href="privacy-policy">Privacy Policy</a></li>
+                                    <li><a href="terms-and-conditions">Terms & Conditions</a></li>
+                                    <li></li>
+                                    <li></li>
+                                    <li></li>
+                                    <li></li>
+                                    <li></li>
+                                    <li></li>
+                                    <li></li>
+                                    <li></li>
+                                    <li><a href="#" style="float:left;"><i class="fa-brands fa-facebook-f" style="font-size: 25px;"></i></a>
+                                    <a href="#" style="float:left;margin-left:10px;"><i class="fa-brands fa-x-twitter" style="font-size: 25px;"></i></a>
+                                    <a href="https://www.instagram.com/metamarq/" target="_blank" style="float: left;margin-left:10px;"><i class="fa-brands fa-instagram" style="font-size: 25px;"></i></a>
+                                  <a href="https://www.linkedin.com/company/metamarq/" target="_blank" style="float: left;margin-left:10px;"><i class="fa-brands fa-linkedin-in" style="font-size: 25px;"></i></a></li>
+                                  <li><a href="">+91 97114 55599</a></li>
+                                  <li><a href="" style="text-transform: none;">support@metamarq.co</a></li>
+                                </ul>
+                                
+                            </div>
+                        </div>
+                    </div>
+                  
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="left" style="background:#fff;">
+                    <ul>
+                       <span>Copyright MetaMarq 2025. All Right Reserved.</span>
+                    </ul>
+                </div>
+                <div class="right" style="background:#fff;">
+                  <span>Design in India, Design for the World.</span>
+                </div>
+            </div>
+        </footer>
+        
+        
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<style>
+
+.icon-bar {
+     position: fixed;
+      right: 0;
+  top: 50%;  
+  transform: translateY(-50%);
+  z-index: 1000;
+  
+}
+
+.icon-bar a {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  transition: all 0.3s ease;
+  color: white;
+  font-size: 18px;
+  
+}
+
+.icon-bar a:hover {
+  background-color: #000;
+}
+
+.whatsapp {
+  background: #00D757;
+  color: white;
+}
+
+.facebook {
+  background: #3B5998;
+  color: white;
+}
+
+.twitter {
+  background: #55ACEE;
+  color: white;
+}
+
+.insta {
+  background: #FF4A35;
+  color: white;
+}
+
+.linkedin {
+  background: #007bb5;
+  color: white;
+}
+
+.youtube {
+  background: #bb0000;
+  color: white;
+}
+
+.mail {
+  background: #EA4335;
+  color: white;
+}
+
+
+</style>
+
+ 
+    <div class="icon-bar">
+  <a href="https://wa.me/919711455599?text=Hello%20I%20am%20interested%20in%20your%20services"  class="whatsapp" targte="_blank"><i class="fa fa-whatsapp"></i></a>
+  <a href="https://www.instagram.com/metamarq/" target="_blank" class="insta"><i class="fa fa-instagram"></i></a> 
+  <a href="#" class="facebook"><i class="fa fa-facebook"></i></a> 
+  <a href="https://www.linkedin.com/company/metamarq/" target="_blank" class="linkedin"><i class="fa fa-linkedin"></i></a>
+  <a href="mailto:support@metamarq.co?cc=feedback@xyz.com&bcc=contact@xyz.org&subject=Mail to GeeksForGeeks&body=Demo email" 
+      target="_blank" target="_blank" class="mail"><i class="fa fa-envelope"></i></a>
+</div>
     </div>
     <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
-    <script src="./js/main.js"></script>
+    <script src="https://kartikrajput.in/m/js/main.js"></script>
    
 </body>
 
